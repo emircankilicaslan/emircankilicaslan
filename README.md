@@ -33,6 +33,7 @@ Bilkent Üniversitesi CTIS mezunuyum. Web uygulamalarını arayüzden veritaban�
 
 | Proje | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
+| [**tasinir-takip**](https://github.com/emircankilicaslan/tasinir-takip) | Demirbaş zimmet ve destek talebi: personel onaylı zimmet tutanağı, yıl sonu sayımı, rol bazlı yetki, değiştirilemez denetim izi | Java 21, Spring Boot 3, PostgreSQL, React, TypeScript, Docker |
 | [**ihale-takip**](https://github.com/emircankilicaslan/ihale-takip) | Kamu ihale süreç takibi: taslaktan sözleşmeye durum akışı, tutara göre onay kademeleri, rol bazlı yetki, değiştirilemez denetim kaydı (292 test) | Java 21, Spring Boot 3, Oracle, Flyway, JWT, Docker |
 | [**evrak-takip**](https://github.com/emircankilicaslan/evrak-takip) | Kurum evrak yönetimi (EBYS) ve 4982 bilgi edinme başvuru takibi: havale zinciri, gizlilik dereceli görünürlük, KVKK maskeleme (214 test) | Java 21, Spring Boot 3, Oracle, Flyway, JWT, Docker |
 | [**StaffDesk**](https://github.com/emircankilicaslan/StaffDesk) | Personel izin ve zimmet yönetimi: onay akışı, bakiye ve iş günü hesabı, birim bazlı yetki (202 test) | Java 21, Spring Boot, PostgreSQL, Flyway, JWT, Docker |
