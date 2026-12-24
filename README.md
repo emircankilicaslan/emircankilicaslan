@@ -34,11 +34,11 @@ Bilkent Üniversitesi CTIS mezunuyum. Web uygulamalarını arayüzden veritaban�
 | Proje | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
 | [**tasinir-takip**](https://github.com/emircankilicaslan/tasinir-takip) | Demirbaş zimmet ve destek talebi: personel onaylı zimmet tutanağı, yıl sonu sayımı, rol bazlı yetki, değiştirilemez denetim izi | Java 21, Spring Boot 3, PostgreSQL, React, TypeScript, Docker |
-| [**ihale-takip**](https://github.com/emircankilicaslan/ihale-takip) | Kamu ihale süreç takibi: taslaktan sözleşmeye durum akışı, tutara göre onay kademeleri, rol bazlı yetki, değiştirilemez denetim kaydı (292 test) | Java 21, Spring Boot 3, Oracle, Flyway, JWT, Docker |
-| [**evrak-takip**](https://github.com/emircankilicaslan/evrak-takip) | Kurum evrak yönetimi (EBYS) ve 4982 bilgi edinme başvuru takibi: havale zinciri, gizlilik dereceli görünürlük, KVKK maskeleme (214 test) | Java 21, Spring Boot 3, Oracle, Flyway, JWT, Docker |
+| [**ihale-takip**](https://github.com/emircankilicaslan/ihale-takip) | Kamu ihale süreç takibi: taslaktan sözleşmeye durum akışı, tutara göre onay kademeleri, rol bazlı yetki, değiştirilemez denetim kaydı (300 test) | Java 21, Spring Boot 3, Oracle, Flyway, JWT, Docker |
+| [**evrak-takip**](https://github.com/emircankilicaslan/evrak-takip) | Kurum evrak yönetimi (EBYS) ve 4982 bilgi edinme başvuru takibi: havale zinciri, gizlilik dereceli görünürlük, KVKK maskeleme (364 test) | Java 21, Spring Boot 3, Oracle, Flyway, JWT, Docker |
 | [**StaffDesk**](https://github.com/emircankilicaslan/StaffDesk) | Personel izin yönetimi: onay akışı, bakiye ve iş günü hesabı, birim bazlı yetki (183 test) | Java 21, Spring Boot, PostgreSQL, Flyway, JWT, Docker |
 | [**FacilityOps**](https://github.com/emircankilicaslan/FacilityOps) | Tesis bazlı arıza/talep takibi: SLA göstergeleri, denetim kaydı, rol bazlı yetki | C#, ASP.NET Core, EF Core, SQL Server, JWT, Docker, xUnit |
-| [**BookTrack**](https://github.com/emircankilicaslan/BookTrack) | Kütüphane ödünç takibi: iş günü bazlı teslim tarihi, gecikme cezası, rapor paneli, eş zamanlılık koruması (181 test) | C#, ASP.NET Core 8, EF Core, SQL Server, JWT, Docker, xUnit |
+| [**BookTrack**](https://github.com/emircankilicaslan/BookTrack) | Kütüphane ödünç takibi: iş günü bazlı teslim tarihi, gecikme cezası, rapor paneli, eş zamanlılık koruması (184 test) | C#, ASP.NET Core 8, EF Core, SQL Server, JWT, Docker, xUnit |
 | [**AssetPulse**](https://github.com/emircankilicaslan/AssetPulse) | Altyapı varlıkları için ölçüm toplama ve alarm platformu: kural motoru, alarm yaşam döngüsü, operatör paneli | C#, ASP.NET Core 8, Dapper, SQL Server, Chart.js, JWT, xUnit |
 
 **Diğer projeler**
